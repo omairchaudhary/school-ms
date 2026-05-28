@@ -1,0 +1,66 @@
+.print-page { max-width: 900px; margin: 0 auto; }
+.print-container {
+  background: white; border: 1px solid var(--border); border-radius: 12px;
+  padding: 40px; box-shadow: var(--shadow);
+}
+.school-header {
+  display: flex; align-items: center; gap: 20px; padding-bottom: 20px;
+  border-bottom: 3px solid #7c3aed; margin-bottom: 20px; text-align: left;
+}
+.school-logo-placeholder {
+  width: 70px; height: 70px; border-radius: 12px;
+  background: linear-gradient(135deg, #7c3aed, #5b21b6); color: white;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 2rem; flex-shrink: 0;
+}
+.school-header h1 { font-size: 1.5rem; color: #1e1b4b; margin: 0; }
+.school-header p { color: #64748b; font-size: 0.85rem; margin: 2px 0; }
+.receipt-title {
+  text-align: center; font-size: 1.2rem; font-weight: 800; color: #7c3aed;
+  letter-spacing: 3px; text-transform: uppercase; margin-bottom: 16px;
+  padding: 8px; background: #f3f0ff; border-radius: 6px;
+}
+.receipt-meta {
+  display: flex; justify-content: space-between; margin-bottom: 20px;
+  font-size: 0.9rem; color: #374151;
+}
+.print-table {
+  width: 100%; border-collapse: collapse; font-size: 0.9rem;
+}
+.print-table th, .print-table td {
+  padding: 8px 12px; border: 1px solid #e5e7eb; text-align: left;
+}
+.print-table th {
+  background: #f3f0ff; color: #1e1b4b; font-weight: 700; font-size: 0.85rem;
+}
+.label-cell {
+  font-weight: 600; color: #374151; width: 40%; background: #fafafa;
+}
+.student-info-grid {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 20px;
+}
+.grade-table td { text-align: left; }
+.fee-detail th { text-align: left; }
+.receipt-footer {
+  display: flex; justify-content: space-between; margin-top: 40px; padding-top: 20px;
+}
+.sign-box { text-align: center; flex: 1; }
+.sign-line { border-bottom: 1px solid #374151; width: 140px; margin: 0 auto 8px; }
+.sign-box p { font-size: 0.85rem; color: #374151; font-weight: 600; }
+.print-note {
+  text-align: center; font-size: 0.75rem; color: #94a3b8; margin-top: 24px;
+  padding-top: 12px; border-top: 1px solid #e5e7eb;
+}
+
+@media print {
+  body { background: white !important; }
+  .no-print { display: none !important; }
+  .print-container { border: none; box-shadow: none; padding: 20px; border-radius: 0; }
+  .app-layout, .sidebar, .app-header { display: none !important; }
+  .main-wrapper { margin: 0 !important; }
+  .main-content { padding: 0 !important; }
+  .school-logo-placeholder { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .receipt-title { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .print-table th { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .overall-result { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+}

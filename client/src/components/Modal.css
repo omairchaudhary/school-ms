@@ -1,0 +1,31 @@
+.modal-overlay {
+  position: fixed; inset: 0; background: rgba(30, 27, 75, 0.4);
+  display: flex; align-items: center; justify-content: center;
+  z-index: 1000; padding: 20px; backdrop-filter: blur(4px);
+  animation: fadeIn 0.2s ease;
+}
+.modal {
+  background: var(--bg-card); border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-lg); max-height: 90vh; overflow-y: auto;
+  animation: scaleIn 0.3s ease; width: 100%;
+}
+.modal-sm { max-width: 440px; }
+.modal-md { max-width: 600px; }
+.modal-lg { max-width: 800px; }
+.modal-header {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 20px 24px; border-bottom: 1px solid var(--border-light);
+  position: sticky; top: 0; background: var(--bg-card); z-index: 1;
+  border-radius: var(--radius-xl) var(--radius-xl) 0 0;
+}
+.modal-header h2 { font-size: 1.15rem; margin: 0; }
+.modal-close {
+  background: var(--primary-bg); color: var(--primary); width: 34px; height: 34px;
+  border-radius: var(--radius-sm); display: flex; align-items: center; justify-content: center;
+}
+.modal-close:hover { background: var(--primary-bg-hover); }
+.modal-body { padding: 24px; }
+.modal-footer {
+  display: flex; gap: 12px; justify-content: flex-end;
+  padding: 16px 24px; border-top: 1px solid var(--border-light);
+}
